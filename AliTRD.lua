@@ -20,7 +20,7 @@ local LocalPlayer = Players.LocalPlayer
 local PLATOBOOST_SERVICE_ID = 41141
 
 -- Roblox usernames (not display names) that skip the key screen.
-local KEYLESS_USERNAMES = { "eleshik" }
+local KEYLESS_USERNAMES = { "eleshik", "Dudushka850" }
 
 -- "name" is what gets searched, both in the world and in the menu icons.
 local TARGETS = {
